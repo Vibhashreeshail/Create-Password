@@ -1,0 +1,21 @@
+h1 {
+  margin: 400px 400px 400px 400px;
+  padding: 30px 200px 30px 200px;
+  font-family: sans-serif;
+  color: black;
+  text-align: center;
+}
+
+form {
+  margin: 100px 200px 100px 200px;
+  padding: 30px 30px 30px 30px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+/* This selector was likely a typo in the original prompt, corrected to .form-control */
+.form-control {
+  border: 1px solid black;
+  border-radius: 5px;
+  /* slightly smaller radius for better look */
+}
